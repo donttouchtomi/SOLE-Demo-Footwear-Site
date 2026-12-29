@@ -1,406 +1,291 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- font cdn link -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-
-    <!-- Roboto Font -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
-        rel="stylesheet">
-
-    <!-- custom css link -->
-    <link rel="stylesheet" href="style.css" />
-    <title>Shoe Site</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SOLE premium sneakers and footwear for every move.">
+  <title>SOLE — Premium Footwear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-<body>
-    <!-- header section starts -->
+  <div class="announcement" role="status">
+    <p>FREE DELIVERY ON ORDERS ABOVE ₦100,000</p>
+  </div>
 
-    <header class="header">
-        <a href="#" class="logo">
-            <img src="./images/MoreLife.svg" alt="More-Life Logo">
+  <header class="site-header">
+    <div class="nav-shell">
+      <button class="icon-button menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <a class="brand" href="#top" aria-label="SOLE homepage">SOLE<span>.</span></a>
+
+      <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+        <a class="active" href="#top">Home</a>
+        <a href="#new-arrivals">New Arrivals</a>
+        <a href="#men">Men</a>
+        <a href="#women">Women</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button search-toggle" type="button" aria-label="Open search" aria-expanded="false">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+        </button>
+        <button class="icon-button wishlist-toggle" type="button" aria-label="View wishlist">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"></path></svg>
+          <span class="action-count" id="wishlist-count">0</span>
+        </button>
+        <button class="icon-button bag-toggle" type="button" aria-label="Open shopping bag" aria-controls="cart-drawer" aria-expanded="false" aria-haspopup="dialog">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 8h12l1 13H5L6 8Z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg>
+          <span class="action-count" id="bag-count">0</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="search-panel" aria-hidden="true">
+      <form id="search-form" role="search">
+        <label for="search-input">Search SOLE</label>
+        <div class="search-field">
+          <input id="search-input" type="search" placeholder="Search sneakers, slides and more" autocomplete="off">
+          <button type="submit">Search</button>
+        </div>
+        <p id="search-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow">SOLE / 2026 COLLECTION</p>
+        <h1 id="hero-title">STEP INTO<br>YOUR NEXT ERA.</h1>
+        <p class="hero-copy">Discover footwear that moves with your lifestyle. Explore our latest collection of sneakers, slides and everyday essentials.</p>
+        <div class="button-row">
+          <a class="button button-light" href="#categories">SHOP COLLECTION</a>
+          <a class="button button-outline" href="#new-arrivals">EXPLORE NEW ARRIVALS</a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#categories" aria-label="Scroll to shop by category">
+        <span>SCROLL</span>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg>
+      </a>
+    </section>
+
+    <section class="section category-section" id="categories" aria-labelledby="categories-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark">EXPLORE THE RANGE</p>
+          <h2 id="categories-title">SHOP BY CATEGORY</h2>
+        </div>
+        <p>Built for the pace of real life — from everyday essentials to statement pairs.</p>
+      </div>
+
+      <div class="category-grid">
+        <a class="category-card category-large" href="#category-listing" data-category="Sneakers">
+          <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1200&q=85" alt="Premium sneakers">
+          <div class="category-overlay"></div>
+          <div class="category-info"><span>01</span><h3>SNEAKERS</h3><p>SHOP NOW <b>→</b></p></div>
         </a>
-
-        <nav class="navBar">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#menu">Menu</a>
-            <a href="#products">Products</a>
-            <a href="#review">Review</a>
-            <a href="#contact">Contact</a>
-            <a href="#blogs">Blogs</a>
-        </nav>
-
-        <div class="icons">
-            <img src="./images/list.png" id="menu-btn" alt="menu-btn">
-            <img src="./images/search.png" id="search-btn" alt="search">
-        </div>
-
-        <div class="search-form">
-            <input type="search" id="search-box" placeholder="search here...">
-            <label for="search-box"></label>
-        </div>
-    </header>
-
-    <!-- header section ends -->
-
-    <!-- home section starts -->
-
-    <section class="home" id="home">
-
-        <div class="content">
-
-            <h3>Nike Air Jordan 1s</h3>
-            <p>The Jordan brand represents success and athleticism, but the shoes
-                can also represent social status in a negative way. This has curated
-                a certain image of who in life is seen as 'superior', and often
-                defines how people behave when it comes to clothing.</p>
-            <a href="#" class="btn">Get yours now</a>
-
-        </div>
-
+        <a class="category-card" href="#category-listing" data-category="Slides">
+          <img src="https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=900&q=85" alt="Comfortable slides">
+          <div class="category-overlay"></div>
+          <div class="category-info"><span>02</span><h3>SLIDES</h3><p>SHOP NOW <b>→</b></p></div>
+        </a>
+        <a class="category-card" href="#category-listing" data-category="Sandals">
+          <img src="https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=85" alt="Modern sandals">
+          <div class="category-overlay"></div>
+          <div class="category-info"><span>03</span><h3>SANDALS</h3><p>SHOP NOW <b>→</b></p></div>
+        </a>
+        <a class="category-card" href="#category-listing" data-category="Formal Shoes">
+          <img src="https://images.unsplash.com/photo-1614252369475-531eba835eb1?auto=format&fit=crop&w=900&q=85" alt="Formal leather shoes">
+          <div class="category-overlay"></div>
+          <div class="category-info"><span>04</span><h3>FORMAL SHOES</h3><p>SHOP NOW <b>→</b></p></div>
+        </a>
+        <a class="category-card" href="#category-listing" data-category="Boots">
+          <img src="https://images.unsplash.com/photo-1608256246200-53e635b5b65f?auto=format&fit=crop&w=900&q=85" alt="Premium boots">
+          <div class="category-overlay"></div>
+          <div class="category-info"><span>05</span><h3>BOOTS</h3><p>SHOP NOW <b>→</b></p></div>
+        </a>
+      </div>
     </section>
 
-    <!-- home section ends -->
-    <!-- about section starts -->
-
-    <section class="about" id="about">
-
-        <h1 class="heading"><span>About</span> Us</h1>
-
-        <div class="row">
-
-            <div class="image">
-                <img src="./images/Nike Logo.jpg" alt="">
-            </div>
-
-            <div class="content">
-                <h3>What Makes Our Sneaker Good</h3>
-                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rerum, accusamus a cumque optio tempora
-                    laboriosam
-                    ipsa reiciendis amet et blanditiis in harum eaque sint tempore perspiciatis aperiam. Eum, adipisci
-                    perspiciatis?
-                </p>
-                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eaque nihil illo doloremque porro debitis
-                    laudantium
-                    aut nisi inventore itaque numquam.</p>
-                <a href="#" class="btn">Learn More</a>
-            </div>
-
+    <section class="section category-listing-section arrivals-section" id="category-listing" aria-labelledby="category-listing-title">
+      <div class="section-heading inline-heading">
+        <div>
+          <p class="eyebrow dark">FOOTWEAR COLLECTION</p>
+          <h2 id="category-listing-title">ALL FOOTWEAR</h2>
         </div>
-
+        <div class="category-filter-bar" aria-label="Filter footwear by category">
+          <button class="category-filter active" type="button" data-category="All" aria-pressed="true">ALL</button>
+          <button class="category-filter" type="button" data-category="Sneakers" aria-pressed="false">SNEAKERS</button>
+          <button class="category-filter" type="button" data-category="Slides" aria-pressed="false">SLIDES</button>
+          <button class="category-filter" type="button" data-category="Sandals" aria-pressed="false">SANDALS</button>
+          <button class="category-filter" type="button" data-category="Formal Shoes" aria-pressed="false">FORMAL SHOES</button>
+          <button class="category-filter" type="button" data-category="Boots" aria-pressed="false">BOOTS</button>
+        </div>
+      </div>
+      <div class="product-grid" id="category-products" aria-live="polite"></div>
     </section>
-    <!-- about section ends -->
-    <!-- menu section starts -->
 
-    <section class="menu" id="menu">
-
-        <h1 class="heading"><span>Our</span> Menu</h1>
-
-        <div class="box-container">
-
-            <div class="box">
-                <img src="./images/landscape jordan.jpg" alt="">
-                <h3>Jordan 1s</h3>
-                <div class="price">$15.99 <span>20.99</span></div>
-                <a href="#" class="btn">Add to Cart</a>
-            </div>
-
-
-            <div class="box">
-                <img src="./images/landscape jordan 2.jpg" alt="">
-                <h3>Jordan 1s mixed</h3>
-                <div class="price">$15.99 <span>20.99</span></div>
-                <a href="#" class="btn">Add to Cart</a>
-            </div>
-
-            <div class="box">
-                <img src="./images/landscape jordan 1.jpg" alt="">
-                <h3>Jordans 1s Retro</h3>
-                <div class="price">$15.99 <span>20.99</span></div>
-                <a href="#" class="btn">Add to Cart</a>
-            </div>
-
-            <div class="box">
-                <img src="./images/landscape jordan.jpg" alt="">
-                <h3>Jordan 1s</h3>
-                <div class="price">$15.99 <span>20.99</span></div>
-                <a href="#" class="btn">Add to Cart</a>
-            </div>
-
-            <div class="box">
-                <img src="./images/landscape jordan 2.jpg" alt="">
-                <h3>Jordan 4s</h3>
-                <div class="price">$15.99 <span>20.99</span></div>
-                <a href="#" class="btn">Add to Cart</a>
-            </div>
-
-            <div class="box">
-                <img src="./images/landscape jordan 1.jpg" alt="">
-                <h3>Nike SB Dunk</h3>
-                <div class="price">$15.99 <span>20.99</span></div>
-                <a href="#" class="btn">Add to Cart</a>
-            </div>
+    <section class="section product-section" id="men" aria-labelledby="men-title">
+      <div class="section-heading inline-heading">
+        <div>
+          <p class="eyebrow dark">FOR HIM</p>
+          <h2 id="men-title">MEN'S FOOTWEAR</h2>
         </div>
-
+      </div>
+      <div class="product-grid" id="men-products" aria-live="polite"></div>
     </section>
-    <!-- menu section ends -->
 
-    <!-- products section starts -->
-
-    <section class="products" id="products">
-
-        <h1 class="heading">Our <span>Products</span></h1>
-
-        <div class="box-container">
-
-            <div class="box">
-                <div class="icons">
-                    <a href="#" class="fas fa-shopping-cart"></a>
-                    <a href="#" class="fas fa-heart"></a>
-                    <a href="#" class="fas fa-eye"></a>
-                </div>
-
-                <div class="image">
-                    <img src="./images/Jordan 1s.jpg" alt="">
-                </div>
-
-                <div class="content">
-                    <h3>Sharp</h3>
-                    <div class="stars">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star-half-alt"></i>
-                    </div>
-                    <div class="price">$15.99 <span>20.99</span></div>
-                </div>
-            </div>
-
-            <div class="box">
-                <div class="icons">
-                    <a href="#" class="fas fa-shopping-cart"></a>
-                    <a href="#" class="fas fa-heart"></a>
-                    <a href="#" class="fas fa-eye"></a>
-                </div>
-
-                <div class="image">
-                    <img src="./images/Jordan 1s.jpg" alt="">
-                </div>
-
-                <div class="content">
-                    <h3>Sharp</h3>
-                    <div class="stars">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star-half-alt"></i>
-                    </div>
-                    <div class="price">$15.99 <span>20.99</span></div>
-                </div>
-            </div>
-
-            <div class="box">
-                <div class="icons">
-                    <a href="#" class="fas fa-shopping-cart"></a>
-                    <a href="#" class="fas fa-heart"></a>
-                    <a href="#" class="fas fa-eye"></a>
-                </div>
-
-                <div class="image">
-                    <img src="./images/Jordan 1s.jpg" alt="">
-                </div>
-
-                <div class="content">
-                    <h3>Sharp</h3>
-                    <div class="stars">
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star"></i>
-                        <i class="fas fa-star-half-alt"></i>
-                    </div>
-                    <div class="price">$15.99 <span>20.99</span></div>
-                </div>
-            </div>
+    <section class="section product-section arrivals-section" id="women" aria-labelledby="women-title">
+      <div class="section-heading inline-heading">
+        <div>
+          <p class="eyebrow dark">FOR HER</p>
+          <h2 id="women-title">WOMEN'S FOOTWEAR</h2>
         </div>
-
+      </div>
+      <div class="product-grid" id="women-products" aria-live="polite"></div>
     </section>
-    <!-- products section ends -->
 
-    <!-- review section starts -->
-
-    <section class="review" id="review">
-        <div class="heading">Customer's <span>Review</span></div>
-
-        <div class="box-container">
-            <div class="box">
-                <img src="" alt="">
-                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quo aliquam veniam magnam, commodi odio
-                    numquam praesentium, quos fugiat distinctio maxime eligendi voluptatem qui perferendis eveniet dolor
-                    ad ex error a.</p>
-                <img src="./images/Anya Foger.jpg" class="user" alt="">
-                <h3>John</h3>
-                <div class="stars">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star-half-alt"></i>
-                </div>
-            </div>
-
-            <div class="box">
-                <img src="" alt="">
-                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quo aliquam veniam magnam, commodi odio
-                    numquam praesentium, quos fugiat distinctio maxime eligendi voluptatem qui perferendis eveniet dolor
-                    ad ex error a.</p>
-                <img src="./images/Anya Foger (2).jpg" class="user" alt="">
-                <h3>John</h3>
-                <div class="stars">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star-half-alt"></i>
-                </div>
-            </div>
-
-            <div class="box">
-                <img src="" alt="">
-                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quo aliquam veniam magnam, commodi odio
-                    numquam praesentium, quos fugiat distinctio maxime eligendi voluptatem qui perferendis eveniet dolor
-                    ad ex error a.</p>
-                <img src="./images/Anya Foger.jpg" class="user" alt="">
-                <h3>John</h3>
-                <div class="stars">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star-half-alt"></i>
-                </div>
-            </div>
+    <section class="section product-section" id="trending" aria-labelledby="trending-title">
+      <div class="section-heading inline-heading">
+        <div>
+          <p class="eyebrow dark">MOST WANTED</p>
+          <h2 id="trending-title">TRENDING NOW</h2>
         </div>
+      </div>
+      <div class="product-grid" id="trending-products" aria-live="polite"></div>
     </section>
-    <!-- review section ends -->
 
-    <!-- contact section starts -->
-
-    <section class="contact" id="contact">
-
-        <h1 class="heading"> Contact <span>Us</span></h1>
-
-        <div class="row">
-            <iframe class="map"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3963.9202346507927!2d3.2731356737298545!3d6.5317582230699385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8f9922117fb3%3A0x8fbef52fadd8bdaf!2sBola%20Taiwo%20St%2C%20Egbe%2C%20Egbe%2FAgodo%20102213%2C%20Lagos!5e0!3m2!1sen!2sng!4v1729758109140!5m2!1sen!2sng"
-                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"></iframe>
-
-            <form action="">
-                <h1>Get In Touch</h1>
-                <div class="inputBox">
-                    <i class="fas fa-user"></i>
-                    <input type="text" placeholder="name">
-                </div>
-                <div class="inputBox">
-                    <i class="fas fa-envelope"></i>
-                    <input type="email" placeholder="email">
-                </div>
-                <div class="inputBox">
-                    <i class="fas fa-phone"></i>
-                    <input type="number" placeholder="number">
-                </div>
-                <input type="submit" value="contact now" class="btn">
-            </form>
+    <section class="section product-section arrivals-section" id="new-arrivals" aria-labelledby="arrivals-title">
+      <div class="section-heading inline-heading">
+        <div>
+          <p class="eyebrow dark">JUST LANDED</p>
+          <h2 id="arrivals-title">NEW ARRIVALS</h2>
         </div>
-
+      </div>
+      <div class="product-grid" id="arrival-products" aria-live="polite"></div>
     </section>
-    <!-- contact section ends -->
-    <!-- blogs section starts -->
-    <section class="blogs" id="blogs">
 
-        <h3 class="heading">Our <span>Blogs</span></h3>
-
-        <div class="box-container">
-
-            <div class="box">
-                <div class="image">
-                    <img src="./images/Jordan 1s.jpg" alt="">
-                </div>
-
-                <div class="content">
-                    <a href="#" class="title">Good Quality shoes</a>
-                    <span>By Admin / 24th Oct, 2024</span>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, sint.</p>
-                    <a href="" class="btn">Read More</a>
-                </div>
-            </div>
-
-            <div class="box">
-                <div class="image">
-                    <img src="./images/Jordan 1s mixed.jpg" alt="">
-                </div>
-
-                <div class="content">
-                    <a href="#" class="title">Good Quality shoes</a>
-                    <span>By Admin / 24th Oct, 2024</span>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, sint.</p>
-                    <a href="" class="btn">Read More</a>
-                </div>
-            </div>
-
-            <div class="box">
-                <div class="image">
-                    <img src="./images/Jordan 1s Retro.jpg" alt="">
-                </div>
-
-                <div class="content">
-                    <a href="#" class="title">Good Quality shoes</a>
-                    <span>By Admin / 24th Oct, 2024</span>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, sint.</p>
-                    <a href="" class="btn">Read More</a>
-                </div>
-            </div>
-        </div>
+    <section class="editorial" aria-labelledby="editorial-title">
+      <div class="editorial-media" role="img" aria-label="Athlete wearing premium footwear"></div>
+      <div class="editorial-content">
+        <p class="eyebrow">SOLE PERFORMANCE / 01</p>
+        <h2 id="editorial-title">MADE FOR<br>EVERY MOVE.</h2>
+        <p>Everyday comfort meets standout style.</p>
+        <a class="button button-light" href="#category-listing">SHOP NOW</a>
+      </div>
     </section>
-    <!-- blogs section starts -->
 
-    <!-- footer section starts -->
-
-    <section class="footer">
-        <div class="share">
-            <a href="#" class="fa-brands fa-facebook-f"></a>
-            <a href="#" class="fa-brands fa-twitter"></a>
-            <a href="#" class="fa-brands fa-instagram"></a>
-            <a href="#" class="fa-brands fa-linkedin"></a>
-            <a href="#" class="fa-brands fa-pinterest-p"></a>
+    <section class="section product-section" id="best-sellers" aria-labelledby="best-title">
+      <div class="section-heading inline-heading">
+        <div>
+          <p class="eyebrow dark">COMMUNITY FAVOURITES</p>
+          <h2 id="best-title">BEST SELLERS</h2>
         </div>
-
-        <div class="links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#menu">Menu</a>
-            <a href="#products">Products</a>
-            <a href="#review">Review</a>
-            <a href="#contact">Contact</a>
-            <a href="#blogs">Blogs</a>
-        </div>
-
-        <div class="credit">Created By <span>Mr Tomisn Akinyemi</span> | All right reserved</div>
+      </div>
+      <div class="product-grid" id="best-products" aria-live="polite"></div>
     </section>
-    <!-- footer section starts -->
-    <!-- custom js link -->
-    <script src="script.js"></script>
+
+    <section class="promo-banner" aria-labelledby="promo-title">
+      <div class="promo-background" aria-hidden="true"></div>
+      <div class="promo-content">
+        <p class="eyebrow">THE NEW STANDARD</p>
+        <h2 id="promo-title">OWN THE<br>EVERYDAY.</h2>
+        <p>New silhouettes. Elevated comfort. Designed to take you further.</p>
+        <a class="button button-light" href="#category-listing">DISCOVER THE COLLECTION</a>
+      </div>
+    </section>
+
+    <section class="newsletter" aria-labelledby="newsletter-title">
+      <div>
+        <p class="eyebrow dark">SOLE MEMBERS</p>
+        <h2 id="newsletter-title">STAY IN THE LOOP.</h2>
+        <p>Sign up for first access to new drops, exclusive offers and members-only events.</p>
+      </div>
+      <form id="newsletter-form" novalidate>
+        <label class="sr-only" for="newsletter-email">Email address</label>
+        <div class="newsletter-field">
+          <input id="newsletter-email" type="email" placeholder="Enter your email address" required>
+          <button type="submit">SUBSCRIBE <span>→</span></button>
+        </div>
+        <p id="newsletter-status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand footer-logo" href="#top">SOLE<span>.</span></a>
+        <p>Premium footwear for every pace, every place and every move.</p>
+        <div class="social-links" aria-label="Social media">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="X">X</a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h3>EXPLORE</h3>
+        <a href="#men">Men</a>
+        <a href="#women">Women</a>
+        <a href="#new-arrivals">New Arrivals</a>
+      </div>
+      <div class="footer-column">
+        <h3>HELP</h3>
+        <a href="#">Contact Us</a>
+        <a href="#">Delivery Information</a>
+      </div>
+      <div class="footer-column">
+        <h3>POLICIES</h3>
+        <a href="#">Returns Policy</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Accessibility</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 SOLE FOOTWEAR. ALL RIGHTS RESERVED.</p>
+      <p>NIGERIA / NGN</p>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cart-overlay" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <p class="eyebrow dark">YOUR SELECTION</p>
+        <h2 id="cart-title">SHOPPING BAG</h2>
+      </div>
+      <button class="cart-close" type="button" aria-label="Close shopping bag">×</button>
+    </div>
+    <div class="cart-content">
+      <div class="cart-empty" id="cart-empty">
+        <p>Your bag is empty.</p>
+        <a href="#category-listing" class="button button-dark cart-continue">EXPLORE FOOTWEAR</a>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+    </div>
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-total">
+        <span>TOTAL</span>
+        <strong id="cart-total">₦0</strong>
+      </div>
+      <p>Delivery and discounts are calculated at checkout.</p>
+      <a class="button button-dark proceed-order" href="checkout.html">PROCEED TO ORDER</a>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
 </body>
-
 </html>

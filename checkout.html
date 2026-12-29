@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Complete your SOLE footwear order.">
+  <title>Checkout — SOLE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="checkout-page">
+  <header class="checkout-header">
+    <a class="brand" href="index.html" aria-label="SOLE homepage">SOLE<span>.</span></a>
+    <a class="checkout-back" href="index.html">← BACK TO SHOP</a>
+  </header>
+
+  <main class="checkout-main">
+    <div class="checkout-intro">
+      <p class="eyebrow dark">SECURE YOUR SELECTION</p>
+      <h1>CHECKOUT</h1>
+      <p>Enter your delivery details and review your order before proceeding.</p>
+    </div>
+
+    <div class="checkout-layout">
+      <section class="checkout-form-section" aria-labelledby="delivery-title">
+        <h2 id="delivery-title">DELIVERY INFORMATION</h2>
+        <form id="checkout-form" novalidate>
+          <div class="form-grid">
+            <label class="form-field">
+              <span>FULL NAME <b>*</b></span>
+              <input type="text" name="fullName" autocomplete="name" required>
+            </label>
+            <label class="form-field">
+              <span>PHONE NUMBER <b>*</b></span>
+              <input type="tel" name="phone" autocomplete="tel" required>
+            </label>
+            <label class="form-field">
+              <span>EMAIL <small>OPTIONAL</small></span>
+              <input type="email" name="email" autocomplete="email">
+            </label>
+            <label class="form-field">
+              <span>STATE <b>*</b></span>
+              <input type="text" name="state" autocomplete="address-level1" required>
+            </label>
+            <label class="form-field">
+              <span>CITY <b>*</b></span>
+              <input type="text" name="city" autocomplete="address-level2" required>
+            </label>
+            <label class="form-field form-field-full">
+              <span>FULL DELIVERY ADDRESS <b>*</b></span>
+              <textarea name="address" rows="4" autocomplete="street-address" required></textarea>
+            </label>
+            <label class="form-field form-field-full">
+              <span>ADDITIONAL DELIVERY INSTRUCTIONS <small>OPTIONAL</small></span>
+              <textarea name="instructions" rows="3"></textarea>
+            </label>
+          </div>
+          <p class="checkout-form-status" id="checkout-form-status" aria-live="polite"></p>
+          <button class="button button-dark checkout-submit" type="submit">PROCEED TO CHECKOUT</button>
+        </form>
+      </section>
+
+      <aside class="order-summary" aria-labelledby="summary-title">
+        <div class="summary-heading">
+          <p class="eyebrow dark">YOUR ORDER</p>
+          <h2 id="summary-title">ORDER SUMMARY</h2>
+        </div>
+        <div id="checkout-empty" class="checkout-empty" hidden>
+          <p>Your bag is empty.</p>
+          <a class="button button-dark" href="index.html#category-listing">EXPLORE FOOTWEAR</a>
+        </div>
+        <div id="checkout-items" class="checkout-items"></div>
+        <div class="summary-total" id="summary-total">
+          <span>TOTAL</span>
+          <strong id="checkout-total">₦0</strong>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="checkout-footer">
+    <a class="brand" href="index.html">SOLE<span>.</span></a>
+    <p>© 2026 SOLE FOOTWEAR. ALL RIGHTS RESERVED.</p>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>
